@@ -293,7 +293,7 @@ services:
 
   ## Image Server
   image-server:
-    image: ghcr.io/elifesciences/epp-image-server:master-62262f60-20261211.0643
+    image: ghcr.io/elifesciences/epp-image-server:master-def96a37-20261215.0505
     environment:
       SOURCE_STATIC: S3Source
       S3SOURCE_ENDPOINT: http://s3mock:9090/
