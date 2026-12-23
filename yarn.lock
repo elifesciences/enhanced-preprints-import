@@ -36,8 +36,8 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/client-s3@npm:^3.374.0":
-  version: 3.1194.0
-  resolution: "@aws-sdk/client-s3@npm:3.1194.0"
+  version: 3.1196.0
+  resolution: "@aws-sdk/client-s3@npm:3.1196.0"
   dependencies:
     "@aws-sdk/checksums": "npm:^3.1003.0"
     "@aws-sdk/core": "npm:^3.982.2"
@@ -50,7 +50,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/69fde56f50d051d109b970f5e116f8ed41ba5007ff20cc379a735d51dbfdd835387286edd2f8a126de3067b00de35980576e204c716312b460632d5f5e80a25b
+  checksum: 10c0/550fabcd4e8373676e5ed3274a5bad7080bc273ddaf47969e082e1f3ac16085a70575ee43ce927aa484258be47b7dba247f9e3f5606939584b624c08bf082c26
   languageName: node
   linkType: hard
 
@@ -210,8 +210,8 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/credential-providers@npm:^3.374.0":
-  version: 3.1194.0
-  resolution: "@aws-sdk/credential-providers@npm:3.1194.0"
+  version: 3.1196.0
+  resolution: "@aws-sdk/credential-providers@npm:3.1196.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.982.2"
     "@aws-sdk/credential-provider-cognito-identity": "npm:^3.973.2"
@@ -229,7 +229,7 @@ __metadata:
     "@smithy/credential-provider-imds": "npm:^4.6.0"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/7e4ff36109e4dc31d9969b4d267bba48f8578950b01c2af986a72b238b1810b98d04dd3e60f9455e9b8bfe2dcebcef79692cd46251c562e1dca6a56aa4ae4270
+  checksum: 10c0/83dd334f91384f58e651b32dffbc66c2911939023285ff8f0093d6e1005c20f75f62b70f6c14bbca5b150bef8cc77429d501196565debdf576ed25117f5ab678
   languageName: node
   linkType: hard
 
