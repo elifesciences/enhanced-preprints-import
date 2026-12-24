@@ -36,13 +36,13 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/client-s3@npm:^3.374.0":
-  version: 3.1196.0
-  resolution: "@aws-sdk/client-s3@npm:3.1196.0"
+  version: 3.1197.0
+  resolution: "@aws-sdk/client-s3@npm:3.1197.0"
   dependencies:
     "@aws-sdk/checksums": "npm:^3.1003.0"
     "@aws-sdk/core": "npm:^3.982.2"
     "@aws-sdk/credential-provider-node": "npm:^3.973.2"
-    "@aws-sdk/middleware-sdk-s3": "npm:^3.972.98"
+    "@aws-sdk/middleware-sdk-s3": "npm:^3.972.99"
     "@aws-sdk/signature-v4-multi-region": "npm:^3.996.53"
     "@aws-sdk/types": "npm:^3.975.2"
     "@smithy/core": "npm:^3.43.2"
@@ -50,7 +50,7 @@ __metadata:
     "@smithy/node-http-handler": "npm:^4.14.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/550fabcd4e8373676e5ed3274a5bad7080bc273ddaf47969e082e1f3ac16085a70575ee43ce927aa484258be47b7dba247f9e3f5606939584b624c08bf082c26
+  checksum: 10c0/063ef887a3145c404818de58427f6f92b2a8c62da05ffe9c3afb6acce7f698fa17bf8561ac657ada9b0b08c25e1478ffa3cfe571130ee841e82905406aea9672
   languageName: node
   linkType: hard
 
@@ -210,8 +210,8 @@ __metadata:
   linkType: hard
 
 "@aws-sdk/credential-providers@npm:^3.374.0":
-  version: 3.1196.0
-  resolution: "@aws-sdk/credential-providers@npm:3.1196.0"
+  version: 3.1197.0
+  resolution: "@aws-sdk/credential-providers@npm:3.1197.0"
   dependencies:
     "@aws-sdk/core": "npm:^3.982.2"
     "@aws-sdk/credential-provider-cognito-identity": "npm:^3.973.2"
@@ -229,13 +229,13 @@ __metadata:
     "@smithy/credential-provider-imds": "npm:^4.6.0"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/83dd334f91384f58e651b32dffbc66c2911939023285ff8f0093d6e1005c20f75f62b70f6c14bbca5b150bef8cc77429d501196565debdf576ed25117f5ab678
+  checksum: 10c0/58b56bf4f96aecfea4bcccf8789ba978768e717763948dd19eae11269ab7580caeb83fa2615f6cd13e212370669e8e93bb0e871a083118cb6541b04d9ff47022
   languageName: node
   linkType: hard
 
-"@aws-sdk/middleware-sdk-s3@npm:^3.972.98":
-  version: 3.972.98
-  resolution: "@aws-sdk/middleware-sdk-s3@npm:3.972.98"
+"@aws-sdk/middleware-sdk-s3@npm:^3.972.99":
+  version: 3.972.99
+  resolution: "@aws-sdk/middleware-sdk-s3@npm:3.972.99"
   dependencies:
     "@aws-sdk/core": "npm:^3.982.2"
     "@aws-sdk/signature-v4-multi-region": "npm:^3.996.53"
@@ -243,7 +243,7 @@ __metadata:
     "@smithy/core": "npm:^3.43.2"
     "@smithy/types": "npm:^4.21.0"
     tslib: "npm:^2.6.2"
-  checksum: 10c0/d163dc8bd35e00b1037e48f30f14fd9a6ec6799762182a5c1805ec1a8cfc9ac98ad2277a6862d022ca3d71d7220c7fcbfb0ef9b97a363044a0d6d9c826ba0213
+  checksum: 10c0/77d8672fe0d80c2af8d7322459b3829e2963f41bcad57df4b1c0b206c3fc77a30ca946e374682f54fc0704485509c61d43bca80045af1460d139a7ef2b2924ea
   languageName: node
   linkType: hard
 
